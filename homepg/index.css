@@ -1,0 +1,248 @@
+body {	background-color: #fff8e7;
+}
+nav {
+	top: 0px;
+	display: flex;
+	position: fixed;
+	justify-content: center;
+	background-color: rgb(3, 43, 15);
+	z-index: 1000;
+	width: 100%;
+	left: 0%;
+	box-shadow: 0 2px 15px rgba(127, 252, 183, 0.08);
+	margin-bottom: 2px;
+}
+.nav--bar {
+	color: black;
+	padding: 4px;
+}
+
+.nav--bar h6 {
+	font-size: medium;
+	padding: 4px;
+	cursor: pointer;
+	color: white;
+}
+.nav--bar h6:hover {
+	color: green;
+}
+#section--one {
+	position: relative;
+	background-color: rgb(34, 66, 41);
+	padding: 75px 40px 75px 40px;
+	height: 650px;
+}
+.section--one--container {
+	position: relative;
+	display: flex;
+
+	background: linear-gradient(135deg, black, rgb(43, 71, 43), rgb(80, 95, 57));
+	height: 300px;
+	justify-content: center;
+	opacity: 1;
+	align-items: center;
+	border-radius: 10px;
+	padding: 120px 2px;
+	box-shadow: 4px rgb(43, 71, 43);
+	border: 0.2px solid white;
+}
+.fa-user {
+	color: #fff8e7;
+	font-size: 20px;
+}
+.home--heading {
+	position: relative;
+	justify-content: center;
+}
+#section--one h5 {
+	color: white;
+	width: 400px;
+	align-items: center;
+
+	position: relative;
+}
+#section--one .moving--img {
+	padding: 10px;
+	position: relative;
+	max-width: 300px;
+	max-height: 300px;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-radius: 20px;
+	justify-content: center;
+	box-shadow: 2px rgba(245, 243, 243, 0.1);
+	background-color: white;
+	margin: 2px;
+}
+
+#section--one .moving--img img {
+	width: 300px;
+	height: 240px;
+	border-radius: 20px;
+}
+.moving--img {
+	padding: 10px;
+	position: relative;
+	max-width: 300px;
+	max-height: 300px;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+	border-radius: 20px;
+	justify-content: center;
+	box-shadow: 2px rgba(245, 243, 243, 0.1);
+	background-color: rgba(221, 217, 217, 0.2);
+	margin: 2px;
+}
+.moving--img:hover {
+	background-color: rgb(222, 252, 193);
+}
+.moving--img img {
+	width: 300px;
+	height: 240px;
+	border-radius: 20px;
+}
+#section--two {
+	padding: 10px;
+
+	position: relative;
+
+	display: grid;
+	justify-content: center;
+	border-bottom: 0.2px solid rgba(0, 0, 0, 0.08);
+}
+/*  */
+.juice--nav--button {
+	background-color: rgba(177, 252, 177, 0.801);
+	border: none;
+	padding: 2 4px 2px 2px;
+	height: 30px;
+	border-radius: 10px;
+	margin-left: 5px;
+}
+.milk--nav--button {
+	background-color: rgba(177, 252, 177, 0.801);
+	border: none;
+	padding: 2 4px 2px 2px;
+	height: 30px;
+	border-radius: 10px;
+	margin-left: 5px;
+}
+.milk--nav--button:hover {
+	background-color: greenyellow;
+	color: white;
+}
+.juice--nav--button:hover {
+	background-color: greenyellow;
+	color: white;
+}
+
+#products--container {
+	justify-content: center;
+	display: grid;
+	position: relative;
+}
+.home---juices {
+	position: relative;
+}
+.home--juices--container {
+	position: relative;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+}
+.home---milk {
+	position: relative;
+}
+.home--milk--container {
+	position: relative;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+.home--juices--button {
+	border-radius: 10px;
+	height: 25px;
+	width: 60%;
+	position: relative;
+	justify-content: center;
+	margin-bottom: 5px;
+	background-color: white;
+	opacity: 0.8;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.home--milk--button {
+	border-radius: 10px;
+	height: 25px;
+	width: 60%;
+	position: relative;
+	justify-content: center;
+	margin-bottom: 5px;
+	background-color: white;
+	opacity: 0.8;
+	border: 1px solid rgba(0, 0, 0, 0.08);
+}
+.home--juices--button:hover {
+	background-color: greenyellow;
+	color: navy;
+}
+.home--milk--button:hover {
+	background-color: greenyellow;
+	color: navy;
+}
+#section--two h6 {
+	padding: 2px;
+	color: green;
+	position: relative;
+
+	justify-content: center;
+	font-size: medium;
+}
+#section--three {
+	position: relative;
+	justify-content: center;
+	display: flex;
+	margin: 0px 5px 0px 5px;
+}
+
+.about--container {
+	position: relative;
+	justify-content: center;
+	display: block;
+	background-color: rgba(82, 82, 82, 0.08);
+	margin: 5px 0px 5px 0px;
+	padding: 4px;
+	border-radius: 10px;
+}
+.about--container h4,
+h5,
+h6 {
+	position: relative;
+	text-align: center;
+}
+#section--four {
+	position: relative;
+	justify-content: center;
+	display: flex;
+	border-bottom: 1px solid rgba(245, 243, 243, 0.1);
+	border-radius: 10px;
+}
+
+.contacts--container {
+	margin: 5px 0px 5px 0px;
+	position: relative;
+	display: block;
+	justify-content: center;
+	background-color: rgba(82, 82, 82, 0.08);
+	padding: 4px;
+	border-radius: 10px;
+}
+.fa-whatsapp {
+	color: green;
+	font-size: 30px;
+}
+.contacts--container h4,
+h5,
+h6 {
+	position: relative;
+	text-align: center;
+}
