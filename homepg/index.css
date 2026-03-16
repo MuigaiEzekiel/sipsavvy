@@ -1,6 +1,6 @@
 body {	background-color: #fff8e7;
 }
-nav {
+/* nav {
 	top: 0px;
 	display: flex;
 	position: fixed;
@@ -25,7 +25,7 @@ nav {
 }
 .nav--bar h6:hover {
 	color: green;
-}
+} */
 #section--one {
 	position: relative;
 	background-color: rgb(34, 66, 41);
@@ -34,25 +34,67 @@ nav {
 }
 .section--one--container {
 	position: relative;
-	display: flex;
+	display: block;
 
 	background: linear-gradient(135deg, black, rgb(43, 71, 43), rgb(80, 95, 57));
-	height: 300px;
+	height: 400px;
 	justify-content: center;
 	opacity: 1;
 	align-items: center;
 	border-radius: 10px;
-	padding: 120px 2px;
+	padding: 40px 2px 90px 2px;
 	box-shadow: 4px rgb(43, 71, 43);
 	border: 0.2px solid white;
+}
+.box--container {
+	position: relative;
+	display: flex;
+	justify-content: center;
+}
+.nav--container {
+	position: relative;
+	display: flex;
+	justify-content: start;
+	margin-left: 30px;
+}
+.nav--container h6 {
+	font-size: medium;
+	padding: 4px;
+	cursor: pointer;
+	color: white;
+}
+.nav--container h6:hover {
+	color: green;
+}
+.profile--container {
+	position: relative;
+	display: flex;
+	left: 10%;
+	align-items: center;
+	padding: 0px 4px 0px 4px;
+}
+.nav {
+	top: 0px;
+	display: flex;
+	justify-content: center;
+}
+.login--btn {
+	max-height: 30px;
+	margin: 0px 0px 0px 10px;
+	border-radius: 10px;
 }
 .fa-user {
 	color: #fff8e7;
 	font-size: 20px;
+	padding: 4px;
 }
 .home--heading {
 	position: relative;
 	justify-content: center;
+	max-width: 15%;
+}
+.home--heading h1 {
+	color: greenyellow;
 }
 #section--one h5 {
 	color: white;
