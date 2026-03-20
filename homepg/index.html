@@ -1,4 +1,5 @@
-<!doctype html><html lang="en">
+<!doctype html>
+<html lang="en">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,6 +8,8 @@
 			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
 		/>
 		<link rel="stylesheet" href="index.css" />
+		<link rel="stylesheet" href="login.css" />
+		<link rel="stylesheet" href="jsnav.css" />
 		<title>sipsavvy</title>
 	</head>
 	<body>
@@ -24,7 +27,7 @@
 				<h6>Contact Us</h6>
 			</div>
 		</nav> -->
-		<section id="section--one">
+		<section id="sectionOne" class="section--one">
 			<div class="section--one--container">
 				<div class="nav">
 					<div class="nav--container">
@@ -46,24 +49,23 @@
 						<button class="login--btn">Login</button>
 					</div>
 				</div>
-
+				<div class="home--heading">
+					<h1>Welcome to sipsavvy.</h1>
+				</div>
 				<div class="box--container">
-					<div class="home--heading">
-						<h1>
-							Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vitae eleifend eros,
-						</h1>
-					</div>
-
 					<div class="moving--img">
+						<img src="image9.jpg" alt="" />
 						<img src="image2.png" alt="" />
-					</div>
-					<div class="moving--img">
-						<img src="image1.jpg" alt="" />
+						<img src="image10.jpg" alt="" />
+						<img src="image5.PNG" alt="" />
+						<img src="image11.jpg" alt="" />
 					</div>
 				</div>
+				<div class="img--btn--container" id="imgbtncontainer"></div>
 			</div>
+			<div></div>
 		</section>
-		<section id="section--two">
+		<section id="sectionTwo" class="section--two">
 			<div id="products--container">
 				<div class="home---juices">
 					<div class="juice--nav">
@@ -71,17 +73,18 @@
 					</div>
 
 					<div class="home--juices--container">
-						<div class="moving--img">
-							<img src="image4.jpg" alt="" /><button class="home--juices--button">order now</button>
+						<div class="product--img">
+							<img src="image6.jpg" alt="" /><button class="home--juices--button">order now</button>
 						</div>
-						<div class="moving--img">
-							<img src="image3.jpg" alt="" /><button class="home--juices--button">order now</button>
+
+						<div class="product--img">
+							<img src="image7.jpg" alt="" /><button class="home--juices--button">order now</button>
 						</div>
-						<div class="moving--img">
-							<img src="image2.png" alt="" /><button class="home--juices--button">order now</button>
-						</div>
-						<div class="moving--img">
+						<div class="product--img">
 							<img src="image1.jpg" alt="" /><button class="home--juices--button">order now</button>
+						</div>
+						<div class="product--img">
+							<img src="image4.jpg" alt="" /><button class="home--juices--button">order now</button>
 						</div>
 						<div><button class="milk--nav--button">See all</button></div>
 					</div>
@@ -89,17 +92,18 @@
 				<div class="home---milk">
 					<h6>Products | Milk</h6>
 					<div class="home--milk--container">
-						<div class="moving--img">
-							<img src="image4.jpg" alt="" /><button class="home--milk--button">order now</button>
+						<div class="product--img">
+							<img src="image12.jpg" alt="" /><button class="home--milk--button">order now</button>
 						</div>
-						<div class="moving--img">
-							<img src="image3.jpg" alt="" /><button class="home--milk--button">order now</button>
+						<div class="product--img">
+							<img src="image8.jpg" alt="" /><button class="home--milk--button">order now</button>
 						</div>
-						<div class="moving--img">
-							<img src="image2.png" alt="" /><button class="home--milk--button">order now</button>
+						<div class="product--img">
+							<img src="image14.jpg" alt="" /><button class="home--milk--button">order now</button>
 						</div>
-						<div class="moving--img">
-							<img src="image1.jpg" alt="" /><button class="home--milk--button">order now</button>
+
+						<div class="product--img">
+							<img src="image13.jpg" alt="" /><button class="home--milk--button">order now</button>
 						</div>
 						<div><button class="juice--nav--button">See all</button></div>
 					</div>
@@ -107,15 +111,17 @@
 			</div>
 		</section>
 		<section id="section--three">
+			<h6>Reviews</h6>
+		</section>
+		<section id="sectionFour" class="section--four">
+			<div class="agreement--container">
+				<h4>User agreement</h4>
+				<h5>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h5>
+			</div>
 			<div class="about--container">
 				<h4>About Us</h4>
-				<h5>
-					Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vitae eleifend eros, sit
-					amet sagittis lectus. Donec pulvinar nisl ex. Fusce ut molestie mi, a dictum neque.
-				</h5>
+				<h5>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</h5>
 			</div>
-		</section>
-		<section id="section--four">
 			<div class="contacts--container">
 				<h4>Contact Us</h4>
 				<div class="icons--container">
@@ -123,5 +129,15 @@
 				</div>
 			</div>
 		</section>
+		<div class="show--form login">
+			<div class="close--login">&times;</div>
+			<form class="login--form">
+				<input type="text" name="name" placeholder="Name" /><br />
+				<input type="email" name="email" placeholder="Email" /><br />
+				<input type="password" name="password" placeholder="Password" /><br />
+				<input type="submit" value="Register" />
+			</form>
+		</div>
+		<script src="index.js"></script>
 	</body>
 </html>
